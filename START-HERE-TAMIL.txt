@@ -1,0 +1,13 @@
+﻿SENTROBYTE — GITHUB PAGES
+
+1. இந்த ZIP-ஐ ஒருமுறை Extract All செய்யுங்கள். index.html தெரியும் folder-ஐத் திறக்கவும்.
+2. GitHub repository → Code → Add file → Upload files. அந்த folder-ன் உள்ளே உள்ள கோப்புகளையும் folders-ஐயும் தேர்ந்தெடுத்து upload செய்யுங்கள். Commit changes அழுத்துங்கள்.
+3. Repository Code tab-ல் index.html, assets, art, brand, services ஒரே level-ல் இருக்க வேண்டும். HTML files அனைத்தையும் தனித்தனியாக ஒரே folder-ல் போடாமல், கொடுக்கப்பட்ட folder அமைப்பைப் பாதுகாக்கவும்.
+4. Settings → Pages → Source: Deploy from a branch → main → /(root) → Save.
+5. Actions-ல் pages build and deployment பச்சை நிறத்தில் முடிந்ததும் Settings → Pages → Visit site திறக்கவும். Project website URL-ல் /docs/ சேர்க்க வேண்டியதில்லை.
+
+முழு editable code: source-code.zip. இதை தனியாக extract செய்யலாம். இந்த உள் ZIP-ஐ GitHub-க்கு upload செய்வது optional. Website-ஐ host செய்ய Node.js, terminal command, GitHub Actions workflow அல்லது மறைக்கப்பட்ட file எதுவும் சேர்க்கத் தேவையில்லை.
+
+பழைய repository-ஐயே பயன்படுத்தினாலும் இதே steps போதும். புதிய பெயரிலும் navigation மற்றும் படங்கள் வேலை செய்யும். Search engine sitemap மற்றும் social share metadata தற்போதைய mathew-18.github.io/sentrobyte URL-க்கு அமைக்கப்பட்டுள்ளன. URL மாற்றினால் source-code.zip உள்ள ROOT-HOSTING.md படி SITE_URL மாற்றி build செய்யலாம்.
+
+WhatsApp enquiries வேலை செய்யும். Live AI மற்றும் நேரடி contact delivery-க்கு source-code.zip-ல் WORKER.md படி backend அமைத்து site-config.js-ல் அதன் public origin-ஐக் கொடுக்கவும். Keys backend-ல் மட்டுமே இருக்க வேண்டும்.
